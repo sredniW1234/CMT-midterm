@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Borel&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Borel&family=Twinkle+Star&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Borel&family=Lexend:wght@100..900&family=Twinkle+Star&display=swap');
+
+html {
+    font-family: Arial, sans-serif;
+    background-color: #415f91;
+    margin: 1em;
+}
+
+/* Header */
+
+header {
+    background-image: url('../images/header_banner.png');
+    padding: 2em 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-bottom: 0.5em;
+    border-radius: 2em;
+    font-family: "Twinkle Star", cursive;
+    text-align: center;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 1);
+}
+
+header h1 {
+    font-size: 4em;
+    margin: 0;
+    margin-bottom: 0.2em;
+}
+
+header h2 {
+    font-size: 2em;
+    margin: 0;
+}
+
+/* Nav */
+
+nav {
+    text-align: center;
+    padding: 1em;
+    background-color: #aac7ff;
+    border-radius: 2em;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 1em;
+}
+
+nav a {
+    text-decoration: none;
+    color: #0a305f;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+nav a:hover {
+    text-decoration: double underline;
+    color: #051d3b;
+}
+
+.selected {
+    text-decoration: double underline;
+    color: #051d3b;
+}
+
+/* Main */
+
+main {
+    justify-items: center;
+    text-align: center;
+    background-color: #705575;
+    padding: 1em 0 1.5em 0;
+    margin: 1em;
+    font-family: "Lexend", sans-serif;
+    text-shadow: 0.1em 0.1em 0.2em rgba(0, 0, 0, 1);
+    border: 0.2em black solid;
+    border-radius: 1em;
+    color: #fff;
+}
+
+figure {
+    margin: 1em auto;
+    max-width: 15em;
+    border-radius: 1em;
+    padding: 0.5em;
+    background-color: #111318;
+    box-shadow: 0 0 1em rgba(0, 0, 0, 0.5);
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+    border: 0.1em solid #000;
+    border-radius: 1em;
+    margin: auto;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+}
+
+main h2 {
+    font-size: 2.5em;
+    margin-top: 0.5em;
+    padding: 0.2em 0.3em;
+    outline-style: dashed;
+    border-radius: 0.2em;
+    width: fit-content;
+}
+
+main p {
+    font-size: 1.5em;
+    line-height: 1.6em;
+    margin: 1em auto;
+    max-width: 800px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 1em;
+    padding: 0.1em;
+    background-color: #aac7ff;
+    border-radius: 2em;
+    font-size: 0.9em;
+    color: #0a305f;
+}

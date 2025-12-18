@@ -1,0 +1,26 @@
+section {
+    max-width: 60%;
+    text-align: left;
+    /* font-size: large; */
+}
+
+section p {
+    margin: 1em;
+    max-width: 100%;
+    /* line-height: 2em; */
+}
+
+figure {
+    max-width: 17em;
+    text-align: center;
+}
+
+.float-right {
+    float: right;
+    margin: 1em 0 1em 1em;
+}
+
+.float-left {
+    float: left;
+    margin: 1em 1em 1em 0;
+}

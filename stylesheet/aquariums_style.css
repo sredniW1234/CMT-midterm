@@ -1,0 +1,48 @@
+section {
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+
+figure {
+    margin: 1em;
+    transform: scale(1);
+    transition: transform 0.3s ease;
+}
+
+figure:hover {
+    transform: scale(1.05);
+}
+
+figure a {
+    text-decoration: none;
+    color: #fad8fd;
+}
+
+figure a:hover {
+    text-decoration: underline;
+}
+
+/* Info section */
+
+article {
+    justify-items: center;
+    margin: 1em;
+    border-radius: 1em;
+    padding: 1em;
+    background-color: #2e3036;
+    box-shadow: 0 0 1em rgba(0, 0, 0, 0.5);
+
+}
+
+article a {
+    font-size: 2em;
+    margin: 0.5em 0 0.2em 0;
+    color: #fff;
+    text-decoration-color: #fad8fd;
+    transition: color 0.3s ease;
+}
+
+article a:hover {
+    text-decoration: double underline;
+    color: #fad8fd;
+}
